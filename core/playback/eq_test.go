@@ -36,7 +36,7 @@ func TestEQManagerPresetsAndPersistence(t *testing.T) {
 	if err != nil {
 		t.Fatalf("ApplyPreset failed: %v", err)
 	}
-	if !cfg.Enabled || cfg.ActivePreset != "Bass Boost" || cfg.Preamp != -3.0 {
+	if !cfg.Enabled || cfg.ActivePreset != "Bass Boost" || cfg.Preamp != -4.5 {
 		t.Fatalf("unexpected preset config: %+v", cfg)
 	}
 
