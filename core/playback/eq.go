@@ -150,6 +150,21 @@ func builtInPresets() map[string]EQPreset {
 				{ID: 6, Enabled: true, Type: EQFilterHighShelf, Freq: 10000, Gain: 1.5, Q: 0.71},
 			},
 		},
+		"ELAC Carina BS243.4": {
+			Name:    "ELAC Carina BS243.4",
+			BuiltIn: true,
+			Preamp:  -3.5,
+			Bands: []EQBand{
+				{ID: 1, Enabled: true, Type: EQFilterHighPass, Freq: 55.9, Gain: 0, Q: 1.40},
+				{ID: 2, Enabled: true, Type: EQFilterPeaking, Freq: 102.5, Gain: -2.9, Q: 0.89},
+				{ID: 3, Enabled: true, Type: EQFilterPeaking, Freq: 377.8, Gain: 1.2, Q: 3.43},
+				{ID: 4, Enabled: true, Type: EQFilterPeaking, Freq: 1181.1, Gain: 0.9, Q: 4.64},
+				{ID: 5, Enabled: true, Type: EQFilterPeaking, Freq: 2110.8, Gain: -1.4, Q: 3.28},
+				{ID: 6, Enabled: true, Type: EQFilterPeaking, Freq: 2781.5, Gain: 3.65, Q: 2.14},
+				{ID: 7, Enabled: true, Type: EQFilterPeaking, Freq: 3632.7, Gain: -3.5, Q: 4.14},
+				{ID: 8, Enabled: true, Type: EQFilterPeaking, Freq: 10839.3, Gain: 2.45, Q: 1.64},
+			},
+		},
 	}
 }
 
