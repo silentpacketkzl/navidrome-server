@@ -79,7 +79,7 @@ jobs:
 
       # The action finds .custom-gcl.yml and lints with a binary built with the linters in tools/
       - name: golangci-lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           version: ${{ steps.golangci-version.outputs.version }}
           problem-matchers: true
